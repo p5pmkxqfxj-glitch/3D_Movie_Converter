@@ -1,0 +1,5 @@
+# Ignore backups and Python artifacts
+*.bak
+*.pyc
+__pycache__/
+.DS_Store
